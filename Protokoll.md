@@ -37,9 +37,3 @@ In dieser Woche nahm die Projektarbeit wieder leicht zu. Es wurde an der Struktu
 ## Woche 6 – 09. Januar bis 15. Januar 2026
 
 In dieser Woche lag der Fokus auf Stabilität und Vorbereitung. Die bestehenden Minigames wurden getestet und kleinere Probleme in der Benutzerführung identifiziert. Parallel dazu wurde mit der Grundlogik für den Habit Tracker begonnen, ohne diesen bereits vollständig umzusetzen. Ziel war es, eine saubere Basis für kommende Features zu schaffen.
-
----
-
-## Fazit
-
-Insgesamt hat sich das Projekt You vs You gut entwickelt. Die wichtigsten Grundlagen sind umgesetzt und die Kernidee ist klar erkennbar. Auch wenn es eine Woche gab, in der nur wenig gearbeitet wurde, war der Gesamtfortschritt positiv. Für die weitere Entwicklung sollte darauf geachtet werden, fokussierter und konstanter zu arbeiten. Overall war die Projektphase erfolgreich und bildet eine solide Grundlage für die nächsten Schritte.
