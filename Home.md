@@ -1,2 +1,2 @@
 Welcome to the You-vs-You wiki!
-Hier gibt es die zugehörige Dokumentaion
+Im Pages Menü gibt es die zugehörige Dokumentaion
