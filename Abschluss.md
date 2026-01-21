@@ -10,3 +10,4 @@ Auch im Game-Bereich zeigte sich Optimierungspotenzial. Die Spiele waren in eine
 - Durch die Auslagerung der zeitintensiven Backend-Entwicklung an Supabase konnten wir uns stärker auf UI/UX konzentrieren und den Fokus auf für den Benutzer relevante Funktionen legen.
 - Die Rollenverteilung im Team hätte klarer definiert sein müssen. Mit einer strengeren Aufgabenverteilung wäre die Projektdokumentation rechtzeitig fertig geworden.
 - Das Deployment ist erfolgreich umgesetzt worden, verursachte jedoch gegen Ende hohen Zeitdruck. Wir haben gelernt, dass es wichtig ist, den Einfluss externer Faktoren wie Supabase oder Umgebungsvariablen frühzeitig einzuschätzen, um das Deployment reibungslos zu planen.
+- Wir hätten uns früher über den genauen Umfang der Projektabgabe, einschließlich der erforderlichen Dokumente, informieren müssen. Außerdem hätte im Team klarer kommuniziert werden müssen, dass die Dokumente bis zum Abgabetermin final vorliegen müssen.
